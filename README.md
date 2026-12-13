@@ -14,11 +14,7 @@ Colours are taken from the DisList icon. The background is a drifting "community
 ## Edit
 **Everything is in `config.js`.** The only things in `index.html` you might touch are the link-preview lines at the top.
 
-## Publish (GitHub Pages)
-1. Make a repo called **DisList** on the same GitHub account.
-2. Upload every file in this folder, including `.github/workflows/static.yml`.
-3. Go to **Settings → Pages → Source: GitHub Actions**.
-4. The site goes live at **https://leafys-portfolio.github.io/DisList/**
-
-If you use a different repo name or account, replace every `https://leafys-portfolio.github.io/DisList` in `index.html` with your real link.
+## Live site
+**https://dislist.discords.workers.dev/**
+Upload `index.html`, `config.js` and `og.jpg` there. If the site address ever changes, replace every `https://dislist.discords.workers.dev` in `index.html` with the new one.
 The invite is `mkemP89q6y`. If it changes, update it in `config.js` and in the top lines of `index.html`.
