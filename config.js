@@ -74,10 +74,11 @@ window.SITE = {
     title: 'How it *works*',
     subtitle: 'From set-up to the top of the list in four steps.',
     steps: [
-      { icon: 'ticket', title: 'Click List Now',    text: 'Hit the List Now button in #how-this-works and set your server up in seconds.' },
-      { icon: 'shield', title: 'Moderators review', text: 'Our moderators check your server follows the rules.' },
-      { icon: 'bot',    title: 'The bot posts it',  text: 'Once approved, our bot posts it in the right category channel.' },
-      { icon: 'rocket', title: 'Bump it',           text: 'Bump every 5 hours to jump back to the top. Premium servers are bumped automatically.' },
+      // url: '' = paste a Discord channel link to add an "open channel" link under that step
+      { icon: 'ticket', title: 'Click List Now',    text: 'Hit the List Now button in #how-this-works and set your server up in seconds.', url: '', linkText: 'Open #how-this-works' },
+      { icon: 'shield', title: 'Moderators review', text: 'Our moderators check your server follows the rules.', url: '', linkText: '' },
+      { icon: 'bot',    title: 'The bot posts it',  text: 'Once approved, our bot posts it in the right category channel.', url: '', linkText: '' },
+      { icon: 'rocket', title: 'Bump it',           text: 'Bump every 5 hours to jump back to the top. Premium servers are bumped automatically.', url: '', linkText: 'Open #bumps' },
     ],
     rulesTitle: 'Listing rules',
     rules: [
@@ -96,21 +97,47 @@ window.SITE = {
     eyebrow: 'explore',
     title: 'How to *search*',
     subtitle: 'Searching for servers is meant to be easy. Use the tags below.',
+    // ┌─ CHANNEL LINKS ──────────────────────────────────────────────────────┐
+    // │ Paste a Discord link into any url: '' below and that item becomes    │
+    // │ clickable. It opens the real channel/tag in Discord.                 │
+    // │ How to copy a link: in Discord, long-press (phone) or right-click    │
+    // │ (PC) the channel → Copy Link. It looks like:                         │
+    // │   https://discord.com/channels/SERVER_ID/CHANNEL_ID                  │
+    // │ For a forum TAG, open the forum, pick the tag, and copy that link.   │
+    // │ Leave url: '' to keep an item not clickable.                         │
+    // └──────────────────────────────────────────────────────────────────────┘
     sizeTitle: 'member-count',
+    sizeUrl: '',                    // link to the #member-count channel (the green title chip)
     sizeText: 'Sort servers by how big they are.',
-    sizes: ['0–500', '501–1,000', '1,001–5,000', '5,000+'],
+    sizes: [
+      { name: '0–500',       url: '' },
+      { name: '501–1,000',   url: '' },
+      { name: '1,001–5,000', url: '' },
+      { name: '5,000+',      url: '' },
+    ],
     categoryTitle: 'category',
+    categoryUrl: '',                // link to the #category channel (the green title chip)
     categoryText: 'Sorted by what type of server it is.',
-    categories: ['Listing', 'Community', 'Discord Server', 'SFW', 'Anime', 'Giveaway', 'YouTube', 'TikTok'],
+    categories: [
+      { name: 'Listing',        url: '' },
+      { name: 'Community',      url: '' },
+      { name: 'Discord Server', url: '' },
+      { name: 'SFW',            url: '' },
+      { name: 'Anime',          url: '' },
+      { name: 'Giveaway',       url: '' },
+      { name: 'YouTube',        url: '' },
+      { name: 'TikTok',         url: '' },
+    ],
     channelsTitle: 'more channels',
     channels: [                     // shown like Discord channel rows
-      { icon: 'star',      name: 'premium',      text: 'Premium servers are posted here.' },
-      { icon: 'sparkle',   name: 'boosters',     text: 'Servers where a member boosted DisList.' },
-      { icon: 'megaphone', name: 'promote-here', text: 'Promote anything.' },
-      { icon: 'handshake', name: 'partnerships', text: 'Partner with DisList.' },
-      { icon: 'rocket',    name: 'bumps',        text: 'Bump your listing back to the top.' },
-      { icon: 'bell',      name: 'notifications', text: 'Get pinged for new listings.' },
+      { icon: 'star',      name: 'premium',       text: 'Premium servers are posted here.',      url: '' },
+      { icon: 'sparkle',   name: 'boosters',      text: 'Servers where a member boosted DisList.', url: '' },
+      { icon: 'megaphone', name: 'promote-here',  text: 'Promote anything.',                     url: '' },
+      { icon: 'handshake', name: 'partnerships',  text: 'Partner with DisList.',                 url: '' },
+      { icon: 'rocket',    name: 'bumps',         text: 'Bump your listing back to the top.',    url: '' },
+      { icon: 'bell',      name: 'notifications', text: 'Get pinged for new listings.',          url: '' },
     ],
+    linkHint: 'tap a channel to open it in Discord', // small hint shown when any link is set. '' hides it
   },
 
   // ══════════════════════════════════════════════════════════════════════════
